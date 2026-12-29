@@ -1,0 +1,202 @@
+img {
+                background-color: withe;
+}
+
+body {
+                font-size: 0.85em;
+                font-family: Arial, Helvetica, sans-serif;
+
+}
+
+:root {
+                --font-size-text: 0.95em;
+                --color-text: hsla(312, 9%, 90%, 0.4);
+                --bg-color-content: hsl(228, 56%, 26%);
+                --marginInline: auto;
+                --paddingInline-Start: auto;
+
+}
+
+h1 {
+                display: none;
+}
+
+main {
+                width: 23em;
+                height: 100vh;
+                background-image: url(./images/bg-mobile.png);
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                gap: 2em;
+                margin-inline: auto;
+}
+
+header,
+section {
+                width: 20em;
+                height: 42vh;
+                background-color: var(--bg-color-content);
+                color: var(--color-text);
+                margin-inline: var(--marginInline);
+                display: flex;
+                color: var(--color-text);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+}
+
+header {
+
+
+                background-color: hsl(228, 56%, 26%);
+                border-radius: 0em 5em 0em 0em;
+
+}
+
+
+.image-one,
+.image-tow,
+.image-three {
+                width: 6em;
+                height: 6em;
+                background-color: hsl(229, 57%, 11%);
+                position: relative;
+}
+
+.image-file {
+                width: 80%;
+                display: flex;
+                flex-direction: row;
+                justify-content: space-evenly;
+                gap: 1em;
+
+}
+
+.image-file img {
+
+                width: 70%;
+                height: 70%;
+                position: absolute;
+                top: 0.5em;
+                right: 0.5em;
+}
+
+section {
+                background-color: hsl(228, 56%, 26%);
+                border-radius: 1em;
+}
+
+
+
+.storage {
+                display: flex;
+                width: 17em;
+                flex-direction: row;
+                justify-content: space-between;
+}
+
+.inp[type="range"] {
+
+                -webkit-appearance: none;
+                appearance: none;
+                border: 0.3em hsl(228, 64%, 14%) solid;
+                border-radius: 0.8em;
+                background: linear-gradient(90deg, hsl(6, 100%, 80%) 0%,
+                                                hsl(6, 100%, 80%) 45%,
+                                                hsl(335, 100%, 65%),
+                                                hsl(335, 100%, 65%)80%,
+                                                hsl(227, 66%, 6%)81%);
+                width: 12em;
+
+}
+
+.inp[type="range"]::-webkit-slider-thumb {
+                background: #fff;
+                -webkit-appearance: none;
+                appearance: none;
+                width: 20px;
+                height: 20px;
+                border-radius: 50%;
+}
+
+.inp[type="range"]::-moz-range-thumb {
+                background: #fff;
+                -webkit-appearance: none;
+                appearance: none;
+                width: 20px;
+                height: 20px;
+                border-radius: 50%;
+}
+
+strong {
+                display: block;
+                width: 7em;
+                height: 3em;
+                border-radius: 0.7em;
+                position: relative;
+                background-color: #fff;
+                bottom: -25%;
+                color: black;
+                padding: 0.5em;
+}
+
+@media(min-width:40em) {
+                main {
+                                width: 100%;
+
+
+                                height: 100vh;
+                                display: grid;
+                                grid-template-columns: repeat(2, auto);
+                                grid-template-rows: auto auto;
+                                gap: 2em;
+                                padding-inline: 1em;
+
+
+
+                }
+
+                header {
+                                margin-block: 50%;
+                }
+
+                strong {
+                                position: relative;
+                                top: -8em;
+                                right: -15%;
+                }
+
+                strong::after {
+                                content: "";
+                                width: 0em;
+                                height: 0em;
+
+                                position: absolute;
+                                border-width: 1.3em;
+                                border-style: solid;
+                                top: 44%;
+                                border-color: transparent white transparent transparent;
+                                right: 0%;
+
+                }
+
+                section {
+                                width: 35em;
+                                height: 23vh;
+                                margin-block: 47%;
+                                display: flex;
+                                flex-direction: column;
+                                justify-content: flex-end;
+
+                }
+
+                label {
+                                margin-top: 50%;
+                }
+
+
+
+
+
+}
